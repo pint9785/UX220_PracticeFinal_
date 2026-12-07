@@ -49,3 +49,7 @@ Hint: Start with PiDay and get the year right. Make the same change in DaysLeft
     f. Make the footer in a cursive font of your choosing from google fonts and with light text and a dark background of sufficient contrast.
 
 ![Contact Us](readmeimages/ContactUs.png)
+
+[Q1](q1.html)
+[Q2](q2.html)
+[Q3](q3.html) 
