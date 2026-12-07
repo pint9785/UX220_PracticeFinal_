@@ -3,9 +3,10 @@
 
 [Edit Here](https://diy-pwa.dev/~/gh/rhildred/UX220PracticeFinal)
 
-[Q1](q1.html)
-[Q2](q2.html)
 [Q3](q3.html) 
+[Q2](q2.html)
+[Q1](q1.html)
+
 
 On the final there will be 5 questions, each worth 4 marks.
 
